@@ -6,8 +6,8 @@ db.Problems.insert(
         "problem_name": "Is MJ10 a Noob Maintainer?",
         "problem statement": "Is MJ10 a Noob Maintainer?",
         "problem_constraints": "None",
-        "time_limit": "5",//sec
-        "memory_limit": "1",//MB
+        "time_constraint": "5",//sec
+        "memory_constraint": "1",//MB
         "correct_code": "#include <iostream> \n using namespace std; int main () {int n; cin >> n; cout << \"no\" <<endl;return 0;}"
     }
 );
